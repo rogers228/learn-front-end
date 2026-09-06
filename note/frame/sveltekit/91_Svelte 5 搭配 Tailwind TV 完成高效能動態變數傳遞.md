@@ -4,16 +4,15 @@
 
 
 ## 1. 為何要傳遞動態變數？
+
+tailwind css 完成了 95% 的靜態class，剩下5% 的 runtime 動態樣式 還是要靠 svelte 及原生css
+
 傳統 Tailwind CSS 的工作原理是在編譯期（Build Time）掃描程式碼中的靜態 Class Name 並生成 CSS。但在以下情境中，靜態 Class 會遇到瓶頸：
-
 無窮盡的動態數值：CMS 後台讓創作者自由選擇任意 Hex 色碼（如 #f43f5e），或是自訂邊距與寬度（如 342px）。
-
 避免 Tailwind Class 膨脹與失效：若在前端使用字串拼接（如 class="bg-[${color}]"），Tailwind 的 Purge 引擎無法在編譯期預測這些字串，導致樣式遺失；或者產生過多一次性的 JIT 類名。
-
 數據驅動 UI (Server-Driven UI)：前端 UI 架構必須作為「積木」，隨時接受伺服器傳來的 JSON 數據並即時轉化為正確的視覺樣式。
-
 透過 CSS 原生變數 (Custom Properties)，我們可以完美銜接「靜態 Tailwind 結構」與「動態 Runtime 數據」。
-
+ 
 
 ## 2. 原理與高效能
 這個架構的高效能建立在 Svelte 5 的 Signal 機制 與 原生 CSS 變數解析引擎 的結合：
