@@ -1,0 +1,1 @@
+因此，如果你要在 SvelteKit + Cloudflare + Drizzle ORM 的架構下做登入系統（包含 Google 第三方登入），Better Auth 是目前 2025/2026 年最頂級、寫起來最順手的首選方案！
