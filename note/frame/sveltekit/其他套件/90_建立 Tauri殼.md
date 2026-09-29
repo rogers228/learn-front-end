@@ -274,3 +274,39 @@ async function runPythonScript() {
   ]
 }
 ```
+
+
+
+## 本地使用 dev
+需要 Rust 程式 cargo
+https://rustup.rs/
+下載並執行 rustup-init.exe。
+
+### 驗證安裝完成
+重開命令視窗 (重新讀取環境變數)
+
+輸入
+rustup --version
+
+將得到
+rustup 1.29.1 (d95a37b6a 2026-08-13)
+info: This is the version for the rustup toolchain manager, not the rustc compiler.
+info: the currently active `rustc` version is `rustc 1.98.1 (48a229cea 2026-09-01)`
+
+這代表 Rust 與 Cargo 已經 100% 成功安裝到你的電腦中！
+
+
+## Visual Studio C++ Build Tools
+解決步驟 (安裝 Visual Studio C++ Build Tools)
+https://aka.ms/vs/17/release/vs_buildtools.exe
+
+
+雙擊執行剛才下載的 vs_buildtools.exe。
+
+開啟安裝介面後，在 「工作負載 (Workloads)」 頁面中：
+
+勾選左上角的 「使用 C++ 的桌面開發」 (Desktop development with C++)。
+
+右側的詳細細項會自動勾選必要元件（包含 MSVC 編譯工具與 Windows SDK），直接點擊右下角 「安裝」 即可。
+
+安裝完成後，請完全關閉目前的 CMD / 終端機視窗。
