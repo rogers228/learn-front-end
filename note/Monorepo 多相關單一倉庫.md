@@ -21,6 +21,13 @@ pnpm workspace 是什麼工具？
 
 pnpm workspace： 專注在 JS/TS 套件與依賴連結，它不會去管 Python 的虛擬環境或 pip 套件。
 
+安裝 pnpm 使用 npm
+npm install -g pnpm
+
+更新本機全域 pnpm
+pnpm self-update
+
+
 # Turborepo
 Turborepo 是一個建置系統（Build System），以 turbo（CLI 指令）操作，在 npm 上有 turbo 套件（通常裝為 devDependencies 或全域安裝），並搭配 turbo.json 設定任務管線與快取。
 
@@ -34,6 +41,8 @@ Turborepo 是「中控面板」：一顆按鈕同時控制所有房間的開關�
 內容快取（Caching）： 根據檔案內容雜湊快取任務結果，沒改動的部分可直接跳過重跑，加快本機與 CI 執行速度
 
 Turborepo： 專注在「任務排程、執行與快取」，它只要能透過命令列呼叫任何語言的指令（例如 python、pytest、go、cargo），就能把它們納入同一個工作流一起調度與快取。
+
+Turborepo 以前用bat將命令收攏及排序，turbo 就是比bat更好的工具
 
 ```
 company-monorepo/
